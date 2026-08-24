@@ -16,3 +16,4 @@ Semua file diproses di browser. Isi workbook tidak dikirim atau disimpan pada se
 ## Menjalankan aplikasi lokal
 
 Jalankan `pnpm dev` dari folder proyek, kemudian buka alamat lokal yang ditampilkan. Build produksi dapat dibuat dengan `pnpm build`.
+"# konvertemisjadwal" 
