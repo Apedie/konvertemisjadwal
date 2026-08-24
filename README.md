@@ -16,4 +16,13 @@ Semua file diproses di browser. Isi workbook tidak dikirim atau disimpan pada se
 ## Menjalankan aplikasi lokal
 
 Jalankan `pnpm dev` dari folder proyek, kemudian buka alamat lokal yang ditampilkan. Build produksi dapat dibuat dengan `pnpm build`.
+
+## Deploy ke Netlify
+
+Proyek sudah dikonfigurasi sebagai Vite SPA statis melalui `netlify.toml`. Hubungkan repositori ke Netlify; pengaturan yang digunakan adalah:
+
+- Build command: `pnpm run build`
+- Publish directory: `dist`
+
+Plugin Next.js tidak diperlukan. Jika plugin tersebut pernah ditambahkan melalui pengaturan Netlify, hapus plugin itu sebelum menjalankan deploy ulang.
 "# konvertemisjadwal" 
